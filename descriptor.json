@@ -1,0 +1,16 @@
+﻿{
+  "Descriptor": {
+    "UId": "09ad654d-c536-f653-f220-88d1288b7386",
+    "PackageVersion": "1.0.0",
+    "Name": "DgNCCFIntegration",
+    "ModifiedOnUtc": "\/Date(1701230176000)\/",
+    "Maintainer": "Customer",
+    "DependsOn": [
+      {
+        "UId": "9b0fe05a-ced5-c4bb-c25b-54f1ad470971",
+        "PackageVersion": "1.0",
+        "Name": "ISAHttpRequest"
+      }
+    ]
+  }
+}
